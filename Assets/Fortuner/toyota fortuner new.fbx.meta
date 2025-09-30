@@ -1,0 +1,327 @@
+fileFormatVersion: 2
+guid: 372187766d196e54facff3a7cd7d6b74
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Body_d2
+    second: {fileID: 2100000, guid: 0e0a85e0491c6024daf8f9cc51a15567, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Interiar_d1
+    second: {fileID: 2100000, guid: 77a02006eee97b447bcc7ecec4de606f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat_rancher_017
+    second: {fileID: 2100000, guid: 2e4e6c7fe72b39945a23fb3cc78124af, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat_rancher_019
+    second: {fileID: 2100000, guid: a543428063ed6fd4fb8cdec789480298, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat_rancher_024
+    second: {fileID: 2100000, guid: b8206a7bd8373b84bab0aca125e1ec31, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat_rancher_025
+    second: {fileID: 2100000, guid: 7a8024d298ba67044b48b83e41248814, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat_rancher_027
+    second: {fileID: 2100000, guid: b79a8d7fc4183564bb0465eaecd52843, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat_sandking_005
+    second: {fileID: 2100000, guid: 2693486bb3e773e4997e596423bf6743, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat_sandking_007
+    second: {fileID: 2100000, guid: 6ea4d129759fe0e4fa8d16de838fbd31, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat_sandking_008
+    second: {fileID: 2100000, guid: ddbec6893269088468db9f1c01a063e2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat_sandking_010
+    second: {fileID: 2100000, guid: 9577de97d52cb6f4a8c2c6ee6a57395f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat_sandking_012
+    second: {fileID: 2100000, guid: 02c44a4348b5bae49abffe6918a45f8a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat_sandking_014
+    second: {fileID: 2100000, guid: 7ee248a39efb4d849920e2f6b45dfcd1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat_sandking_020
+    second: {fileID: 2100000, guid: 07c31db1a049663478ae9429d27a2487, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat_sandking_025
+    second: {fileID: 2100000, guid: a56455c5cb4587940a9998f613ecb882, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat_sandking_029
+    second: {fileID: 2100000, guid: 0520859ad1b4c87498a18250971c9939, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat_sandking_032
+    second: {fileID: 2100000, guid: 3c4ba6d4eaae2d04cbb6d320d6e7115f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat_sandking_033
+    second: {fileID: 2100000, guid: 01f3d5d9273bfea40ae4bb637442f4a0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat_sandking_051
+    second: {fileID: 2100000, guid: 1f526334ff8e1ae41adbe5e67245e4be, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat_sandking_052
+    second: {fileID: 2100000, guid: dee926b03e5eef74f8c26a274d97b448, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat_sandking_058
+    second: {fileID: 2100000, guid: 230209e2cb3986f4db75ea941b358e43, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat_sandking_059
+    second: {fileID: 2100000, guid: b486a58c452c2054eb79488058aa6408, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat_sandking_062
+    second: {fileID: 2100000, guid: 0e107beb645b0df4d8d2b2917e5dbb94, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat_sandking_065
+    second: {fileID: 2100000, guid: 51732fdc7f76ed54081f551ab125ad56, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat_sandking_071
+    second: {fileID: 2100000, guid: 62bcfd0eca73eb5428ad776984c86e3d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat_sandking_073
+    second: {fileID: 2100000, guid: 888b022d167fcbf4499b77b22b55573b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat_sandking_074
+    second: {fileID: 2100000, guid: 7c797670c42f65e4f838213866a995ce, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat_sandking_076
+    second: {fileID: 2100000, guid: 2d103eca3e711874eafaeac9e42db78a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat_sandking_078
+    second: {fileID: 2100000, guid: 81c80f5cb79bb6e40a8442d9624d33bb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat_sandking_082
+    second: {fileID: 2100000, guid: 48c050a0bd3a280418dfe190ea25ff3c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat_sandking_085
+    second: {fileID: 2100000, guid: 15e96d77977c0b94d9185b625745e84d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mat_sandking_086
+    second: {fileID: 2100000, guid: 63d37a71d775fe24b9310073119196be, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: New_Material_1_d3
+    second: {fileID: 2100000, guid: cd589ee735447c644a0c75976c5d28f7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: New_Material_6_d1
+    second: {fileID: 2100000, guid: 9c121ac5f630e274e985b3543aad31e1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: black_d1
+    second: {fileID: 2100000, guid: 3c6069534e852ca4180497158bbee116, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: black_int
+    second: {fileID: 2100000, guid: 41c6091818a85bb45ba262d043a725cc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: c
+    second: {fileID: 2100000, guid: 7de483d5743ba46429e53e97b154c8ae, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: caterhamDiffuse
+    second: {fileID: 2100000, guid: 500a59f52a053164483935972794bfc5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: head_light
+    second: {fileID: 2100000, guid: adcc05944fc740949b16a38cb1788b8c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: int_d3
+    second: {fileID: 2100000, guid: e406c3113573041448e7609a4d014056, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mirror_all_cars
+    second: {fileID: 2100000, guid: 3a2b14178e417db4d93dc72cae5ffb0f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mirror_low_d1
+    second: {fileID: 2100000, guid: 3212ba8ff4a6739409ad30a598ce2a2c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: red_light
+    second: {fileID: 2100000, guid: 32ec99604e92b4f4fb9f6b94d5decfa4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: seat_d1
+    second: {fileID: 2100000, guid: 3bc6e71d72bbbb7469db4d5d24b667c1, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 1
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 0
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
